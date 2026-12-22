@@ -1,0 +1,11 @@
+[
+  {"id": "P01", "importe_centimos": 2000},
+  {"id": "P01", "importe_centimos": 2000},
+  {"id": "P02", "importe_centimos": 2000},
+  {"id": "P03", "importe_centimos": 1500},
+  {"id": "P04", "importe_centimos": 500},
+  {"id": "P05", "importe_centimos": 0},
+  {"id": "P06", "importe_centimos": 3500},
+  {"id": "P06", "importe_centimos": 3800},
+  {"id": "P07"}
+]

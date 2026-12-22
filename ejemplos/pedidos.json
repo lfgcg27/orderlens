@@ -1,0 +1,8 @@
+[
+  {"id": "A", "importe_centimos": 2000},
+  {"id": "B", "importe_centimos": 3500},
+  {"id": "C", "importe_centimos": 0},
+  {"id": "A", "importe_centimos": 2000},
+  {"id": "B", "importe_centimos": 3800},
+  {"id": "D"}
+]
