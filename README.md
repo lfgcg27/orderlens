@@ -2,7 +2,7 @@
 
 Order reconciliation with Python and SQLite
 
-[Try the interactive sales report](https://lfgcg27.github.io/#proyecto/orderlens) · [Portfolio](https://lfgcg27.github.io/)
+[Try the interactive sales report](https://lfgcg27.github.io/en/#proyecto/orderlens) · [Portfolio](https://lfgcg27.github.io/en/) · [Informe en español](https://lfgcg27.github.io/#proyecto/orderlens)
 
 A fictional stationery shop needs reliable order totals before reporting sales. This project reproduces two ways those totals can go wrong.
 
